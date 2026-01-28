@@ -33,6 +33,7 @@ class LoggerFinisher extends AbstractFinisher implements LoggerAwareInterface
      */
     protected $defaultOptions = [
         'finisherVariables' => [],
+        'storagePid' => 0,
     ];
 
     protected function executeInternal(): ?string
@@ -67,6 +68,7 @@ class LoggerFinisher extends AbstractFinisher implements LoggerAwareInterface
         }
 
         $data = [
+            'pid' => (int)$this->parseOption('storagePid'),
             'crdate' => $now,
             'tstamp' => $now,
             'page' => (new Typo3Version())->getMajorVersion() < 13 ? $this->getTypoScriptFrontendController()->id : $this->finisherContext->getRequest()->getAttribute('frontend.page.information')->getId(),

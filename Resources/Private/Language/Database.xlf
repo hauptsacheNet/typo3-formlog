@@ -8,6 +8,10 @@
         <source>Log form data</source>
       </trans-unit>
 
+      <trans-unit id="formEditor.elements.Form.editor.finishers.LogFormData.storagePid.label">
+        <source>Storage Page ID</source>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>
