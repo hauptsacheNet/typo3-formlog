@@ -22,6 +22,11 @@ TYPO3:
                           identifier: header
                           templateName: Inspector-CollectionElementHeaderEditor
                           label: formEditor.elements.Form.editor.finishers.LogFormData.label
+                        200:
+                          identifier: storagePid
+                          templateName: Inspector-TextEditor
+                          label: formEditor.elements.Form.editor.finishers.LogFormData.storagePid.label
+                          propertyPath: options.storagePid
                         9999:
                           identifier: removeButton
                           templateName: Inspector-RemoveElementEditor
